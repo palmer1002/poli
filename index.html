@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Message Caché</title>
+    <style>
+        body {
+            background-color: #000000;
+            /* fond noir */
+            color: #000000;
+            /* texte noir invisible */
+            font-family: monospace;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .message-caché {
+            font-size: 24px;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button onclick="révéler()">Clique ici pour voir le message</button>
+
+    <div class="message-caché" id="message">
+        IMPOLI x 1000
+    </div>
+
+    <script>
+        function révéler() {
+            // Change la couleur du texte pour qu'il devienne visible
+            document.getElementById("message").style.color = "#ffffff";
+        }
+    </script>
+
+</body>
+
+</html>
